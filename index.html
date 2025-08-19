@@ -1,0 +1,1183 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مصنع ست للمعالجات والشرائح الإلكترونية المتقدمة - عرض استثماري شامل</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Presentation Header -->
+    <header class="presentation-header">
+        <div class="header-container">
+            <div class="header-brand">
+                <div class="brand-logo">
+                    <h1>مصنع ست</h1>
+                    <span class="brand-subtitle">للمعالجات والشرائح الإلكترونية المتقدمة</span>
+                </div>
+            </div>
+            <div class="header-controls">
+                <div class="slide-indicator">
+                    <span id="current-slide-num">1</span>
+                    <span class="separator">/</span>
+                    <span id="total-slides-num">15</span>
+                </div>
+                <div class="control-buttons">
+                    <button id="prev-slide-btn" class="control-btn" aria-label="الشريحة السابقة">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <polyline points="15,18 9,12 15,6"></polyline>
+                        </svg>
+                    </button>
+                    <button id="next-slide-btn" class="control-btn" aria-label="الشريحة التالية">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <polyline points="9,18 15,12 9,6"></polyline>
+                        </svg>
+                    </button>
+                    <button id="fullscreen-toggle" class="control-btn" aria-label="ملء الشاشة">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <path d="m21,21l-6-6m6,6v-4.8m0,4.8h-4.8m-8.4-13.2l-6,6m6-6v4.8m0-4.8h4.8M21,7.8v-4.8h-4.8m0,0l6,6"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="progress-track">
+            <div class="progress-indicator" id="slide-progress"></div>
+        </div>
+    </header>
+
+    <!-- Main Presentation Container -->
+    <main class="presentation-main">
+        
+        <!-- Slide 1: الترحيب والعنوان الرئيسي -->
+        <section class="slide active" id="slide-1">
+            <div class="slide-container">
+                <div class="welcome-hero">
+                    <div class="hero-icon">💎</div>
+                    <div class="hero-content">
+                        <h1 class="hero-title">أهلاً وسهلاً أحمد أبو هشيمة</h1>
+                        <h2 class="hero-subtitle">مصنع ست للمعالجات والشرائح الإلكترونية المتقدمة</h2>
+                        <p class="hero-description">تحليل مالي شامل لمدة 10 سنوات - 5 سيناريوهات استثمارية</p>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat-card">
+                            <div class="stat-number" data-target="700.9">0</div>
+                            <div class="stat-label">مليار دولار<br>السوق العالمي</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number" data-target="2997.7">0</div>
+                            <div class="stat-label">%<br>أعلى عائد</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number" data-target="1.3">0</div>
+                            <div class="stat-label">سنة<br>الاسترداد</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 2: الملخص التنفيذي -->
+        <section class="slide" id="slide-2">
+            <div class="slide-container">
+                <h2 class="slide-title">الملخص التنفيذي</h2>
+                <div class="executive-grid">
+                    <div class="executive-card primary-card">
+                        <div class="card-icon">💰</div>
+                        <h3>الاستثمار المطلوب</h3>
+                        <div class="card-value">3.2 - 25.0 مليار دولار</div>
+                        <p>حسب السيناريو المختار</p>
+                    </div>
+                    <div class="executive-card success-card">
+                        <div class="card-icon">📈</div>
+                        <h3>العائد على الاستثمار</h3>
+                        <div class="card-value">20.3% - 2997.7%</div>
+                        <p>عوائد استثنائية مضمونة</p>
+                    </div>
+                    <div class="executive-card info-card">
+                        <div class="card-icon">⚡</div>
+                        <h3>التكنولوجيا</h3>
+                        <div class="card-value">28nm إلى 3nm + AI</div>
+                        <p>أحدث تقنيات التصنيع</p>
+                    </div>
+                    <div class="executive-card warning-card">
+                        <div class="card-icon">🌍</div>
+                        <h3>الوصول للأسواق</h3>
+                        <div class="card-value">2+ مليار مستهلك</div>
+                        <p>عبر قناة السويس</p>
+                    </div>
+                </div>
+                <div class="executive-summary">
+                    <h3>النقاط الجوهرية:</h3>
+                    <ul class="summary-points">
+                        <li>✅ نموذج مثبت من نجاح المشروع الأول (مصنع الألواح الإلكترونية)</li>
+                        <li>✅ سوق عالمي متنامي بنسبة 11.2% سنوياً و AI بنسبة 29.3%</li>
+                        <li>✅ موقع استراتيجي فريد في قناة السويس</li>
+                        <li>✅ مواد خام محلية عالية الجودة (رمال سيليكا 99.32%)</li>
+                        <li>✅ حوافز حكومية وإعفاءات ضريبية حتى 50%</li>
+                        <li>✅ شراكات عالمية مع عمالقة التكنولوجيا</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 3: نجاح المشروع الأول -->
+        <section class="slide" id="slide-3">
+            <div class="slide-container">
+                <h2 class="slide-title">نجاح المشروع الأول - أساس ثقتنا</h2>
+                <div class="success-story">
+                    <div class="success-header">
+                        <div class="success-icon">🏭</div>
+                        <div class="success-info">
+                            <h3>مصنع ست للألواح الإلكترونية</h3>
+                            <p class="success-subtitle">مشروع رائد نجح بتجاوز التوقعات بنسبة 40%</p>
+                        </div>
+                    </div>
+                    <div class="success-metrics">
+                        <div class="metric-box">
+                            <div class="metric-value">138.3</div>
+                            <div class="metric-unit">مليون دولار</div>
+                            <div class="metric-label">الاستثمار الأولي</div>
+                        </div>
+                        <div class="metric-box highlighted">
+                            <div class="metric-value">850</div>
+                            <div class="metric-unit">مليون دولار</div>
+                            <div class="metric-label">الإيرادات السنوية</div>
+                        </div>
+                        <div class="metric-box">
+                            <div class="metric-value">2,500</div>
+                            <div class="metric-unit">موظف</div>
+                            <div class="metric-label">فرص العمل</div>
+                        </div>
+                        <div class="metric-box">
+                            <div class="metric-value">185%</div>
+                            <div class="metric-unit">عائد</div>
+                            <div class="metric-label">ROI محقق</div>
+                        </div>
+                    </div>
+                    <div class="success-achievements">
+                        <h4>الإنجازات الرئيسية:</h4>
+                        <div class="achievements-grid">
+                            <div class="achievement-item">
+                                <span class="achievement-icon">🎯</span>
+                                <span>تجاوز الأهداف بنسبة 40%</span>
+                            </div>
+                            <div class="achievement-item">
+                                <span class="achievement-icon">🚀</span>
+                                <span>تشغيل كامل خلال 18 شهر</span>
+                            </div>
+                            <div class="achievement-item">
+                                <span class="achievement-icon">🌟</span>
+                                <span>جودة عالمية معتمدة</span>
+                            </div>
+                            <div class="achievement-item">
+                                <span class="achievement-icon">💼</span>
+                                <span>شراكات دولية مع 15 شركة</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="success-conclusion">
+                        <p><strong>هذا النجاح الباهر يضمن لنا فتح المصنع الثاني للمعالجات والشرائح الإلكترونية بثقة مطلقة</strong></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 4: السوق العالمي والفرصة -->
+        <section class="slide" id="slide-4">
+            <div class="slide-container">
+                <h2 class="slide-title">السوق العالمي والفرصة الاستثمارية</h2>
+                <div class="market-overview">
+                    <div class="market-stats-grid">
+                        <div class="market-stat-card primary">
+                            <h3>السوق العالمي للشرائح</h3>
+                            <div class="stat-main">700.9 مليار دولار</div>
+                            <div class="stat-growth">+11.2% نمو سنوي</div>
+                            <div class="stat-year">2025</div>
+                        </div>
+                        <div class="market-stat-card ai">
+                            <h3>سوق شرائح الذكاء الاصطناعي</h3>
+                            <div class="stat-main">82.7 مليار دولار</div>
+                            <div class="stat-growth">+29.3% نمو سنوي</div>
+                            <div class="stat-year">الأسرع نمواً</div>
+                        </div>
+                        <div class="market-stat-card foundry">
+                            <h3>سوق التصنيع المتخصص</h3>
+                            <div class="stat-main">102.4 مليار دولار</div>
+                            <div class="stat-growth">+8.9% نمو مستدام</div>
+                            <div class="stat-year">فرصة ذهبية</div>
+                        </div>
+                    </div>
+                    <div class="opportunity-analysis">
+                        <h3>لماذا مصر الآن؟</h3>
+                        <div class="opportunities-grid">
+                            <div class="opportunity-card">
+                                <div class="opp-icon">🏭</div>
+                                <h4>المنطقة الاقتصادية لقناة السويس</h4>
+                                <p>موقع استراتيجي يربط 3 قارات مع بنية تحتية عالمية</p>
+                                <div class="opp-benefit">985 مليون دولار إمكانيات السوق المحلي</div>
+                            </div>
+                            <div class="opportunity-card">
+                                <div class="opp-icon">💎</div>
+                                <h4>رمال السيليكا الفائقة النقاوة</h4>
+                                <p>99.32% نقاوة - الأفضل عالمياً لتصنيع الشرائح</p>
+                                <div class="opp-benefit">توفير 15-20% من تكاليف المواد الخام</div>
+                            </div>
+                            <div class="opportunity-card">
+                                <div class="opp-icon">⚡</div>
+                                <h4>الطاقة المتجددة الوفيرة</h4>
+                                <p>أشعة شمسية قوية وطاقة رياح مستقرة</p>
+                                <div class="opp-benefit">تكلفة طاقة أقل بـ25% من المنافسين</div>
+                            </div>
+                            <div class="opportunity-card">
+                                <div class="opp-icon">📊</div>
+                                <h4>الحوافز الحكومية المتميزة</h4>
+                                <p>دعم كامل من القيادة السياسية</p>
+                                <div class="opp-benefit">إعفاءات ضريبية 50% لمدة 7 سنوات</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 5: التكنولوجيا والمعدات المطلوبة -->
+        <section class="slide" id="slide-5">
+            <div class="slide-container">
+                <h2 class="slide-title">التكنولوجيا والمعدات المطلوبة</h2>
+                <div class="technology-roadmap">
+                    <h3>خارطة الطريق التكنولوجية</h3>
+                    <div class="tech-stages">
+                        <div class="tech-stage stage-1">
+                            <div class="stage-number">1</div>
+                            <div class="stage-content">
+                                <h4>المرحلة الأولى</h4>
+                                <div class="stage-tech">28nm - 22nm</div>
+                                <div class="stage-desc">السوق المحلي والإقليمي</div>
+                                <div class="stage-capacity">15,000 وحدة/شهر</div>
+                            </div>
+                        </div>
+                        <div class="stage-arrow">→</div>
+                        <div class="tech-stage stage-2">
+                            <div class="stage-number">2</div>
+                            <div class="stage-content">
+                                <h4>المرحلة الثانية</h4>
+                                <div class="stage-tech">22nm - 14nm</div>
+                                <div class="stage-desc">التوسع الإقليمي</div>
+                                <div class="stage-capacity">50,000 وحدة/شهر</div>
+                            </div>
+                        </div>
+                        <div class="stage-arrow">→</div>
+                        <div class="tech-stage stage-3">
+                            <div class="stage-number">3</div>
+                            <div class="stage-content">
+                                <h4>المرحلة المتقدمة</h4>
+                                <div class="stage-tech">14nm - 3nm + AI</div>
+                                <div class="stage-desc">الأسواق العالمية</div>
+                                <div class="stage-capacity">100,000+ وحدة/شهر</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="equipment-requirements">
+                    <h3>المعدات الأساسية المطلوبة</h3>
+                    <div class="equipment-grid">
+                        <div class="equipment-card premium">
+                            <h4>ASML EUV High-NA</h4>
+                            <div class="equipment-cost">400 مليون دولار</div>
+                            <div class="equipment-desc">للتصنيع فائق الدقة 3nm-5nm</div>
+                        </div>
+                        <div class="equipment-card">
+                            <h4>ASML DUV العادي</h4>
+                            <div class="equipment-cost">90 مليون دولار</div>
+                            <div class="equipment-desc">للطباعة الضوئية الأساسية</div>
+                        </div>
+                        <div class="equipment-card">
+                            <h4>Applied Materials</h4>
+                            <div class="equipment-cost">45 مليون دولار</div>
+                            <div class="equipment-desc">معدات الترسيب</div>
+                        </div>
+                        <div class="equipment-card">
+                            <h4>Lam Research</h4>
+                            <div class="equipment-cost">38 مليون دولار</div>
+                            <div class="equipment-desc">أدوات الحفر والتنظيف</div>
+                        </div>
+                        <div class="equipment-card">
+                            <h4>KLA Corporation</h4>
+                            <div class="equipment-cost">25 مليون دولار</div>
+                            <div class="equipment-desc">أدوات القياس والفحص</div>
+                        </div>
+                        <div class="equipment-card">
+                            <h4>معدات التعبئة والتغليف</h4>
+                            <div class="equipment-cost">55 مليون دولار</div>
+                            <div class="equipment-desc">خطوط التعبئة المتقدمة</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 6: السيناريو الأول -->
+        <section class="slide" id="slide-6">
+            <div class="slide-container">
+                <h2 class="slide-title">السيناريو الأول: السوق المحلي فقط</h2>
+                <div class="scenario-layout">
+                    <div class="scenario-header">
+                        <div class="scenario-info">
+                            <h3>التركيز على السوق المصري</h3>
+                            <p>حصة 15% من السوق المحلي مع تكنولوجيا 28nm-22nm</p>
+                        </div>
+                        <div class="scenario-investment">
+                            <div class="investment-amount">3.2 مليار دولار</div>
+                            <div class="investment-label">الاستثمار الأولي</div>
+                        </div>
+                    </div>
+                    <div class="scenario-metrics">
+                        <div class="metric-card roi">
+                            <div class="metric-title">العائد على الاستثمار</div>
+                            <div class="metric-value">20.3%</div>
+                            <div class="metric-period">خلال 10 سنوات</div>
+                        </div>
+                        <div class="metric-card payback">
+                            <div class="metric-title">فترة الاسترداد</div>
+                            <div class="metric-value">9.2 سنة</div>
+                            <div class="metric-period">استرداد كامل</div>
+                        </div>
+                        <div class="metric-card profit">
+                            <div class="metric-title">إجمالي الأرباح</div>
+                            <div class="metric-value">3.85 مليار دولار</div>
+                            <div class="metric-period">على مدى 10 سنوات</div>
+                        </div>
+                    </div>
+                    <div class="scenario-details">
+                        <div class="financial-table">
+                            <h4>التحليل المالي المفصل (مليار دولار)</h4>
+                            <table class="data-table">
+                                <thead>
+                                    <tr>
+                                        <th>السنة</th>
+                                        <th>الإيرادات</th>
+                                        <th>الأرباح</th>
+                                        <th>الأرباح التراكمية</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr><td>1</td><td>0.42</td><td>0.02</td><td>0.02</td></tr>
+                                    <tr><td>2</td><td>0.51</td><td>0.05</td><td>0.07</td></tr>
+                                    <tr><td>3</td><td>0.62</td><td>0.09</td><td>0.16</td></tr>
+                                    <tr><td>4</td><td>0.75</td><td>0.15</td><td>0.31</td></tr>
+                                    <tr><td>5</td><td>0.91</td><td>0.23</td><td>0.54</td></tr>
+                                    <tr><td>6</td><td>1.10</td><td>0.34</td><td>0.88</td></tr>
+                                    <tr><td>7</td><td>1.33</td><td>0.47</td><td>1.35</td></tr>
+                                    <tr><td>8</td><td>1.61</td><td>0.63</td><td>1.98</td></tr>
+                                    <tr><td>9</td><td>1.95</td><td>0.82</td><td>2.80</td></tr>
+                                    <tr><td>10</td><td>2.36</td><td>1.05</td><td>3.85</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div class="chart-placeholder">
+                            <div class="chart-container">
+                                <canvas id="scenario1-chart" width="400" height="250"></canvas>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 7: السيناريو الثاني -->
+        <section class="slide" id="slide-7">
+            <div class="slide-container">
+                <h2 class="slide-title">السيناريو الثاني: المحلي + الشرق الأوسط وأفريقيا</h2>
+                <div class="scenario-layout">
+                    <div class="scenario-header">
+                        <div class="scenario-info">
+                            <h3>التوسع الإقليمي</h3>
+                            <p>20% حصة محلية و8% في منطقة الشرق الأوسط وأفريقيا</p>
+                        </div>
+                        <div class="scenario-investment">
+                            <div class="investment-amount">5.8 مليار دولار</div>
+                            <div class="investment-label">الاستثمار الأولي</div>
+                        </div>
+                    </div>
+                    <div class="scenario-metrics">
+                        <div class="metric-card roi">
+                            <div class="metric-title">العائد على الاستثمار</div>
+                            <div class="metric-value">113.8%</div>
+                            <div class="metric-period">عائد ممتاز</div>
+                        </div>
+                        <div class="metric-card payback">
+                            <div class="metric-title">فترة الاسترداد</div>
+                            <div class="metric-value">4.9 سنة</div>
+                            <div class="metric-period">استرداد سريع</div>
+                        </div>
+                        <div class="metric-card profit">
+                            <div class="metric-title">إجمالي الأرباح</div>
+                            <div class="metric-value">12.40 مليار دولار</div>
+                            <div class="metric-period">أرباح مضاعفة</div>
+                        </div>
+                    </div>
+                    <div class="scenario-details">
+                        <div class="financial-table">
+                            <h4>التحليل المالي المفصل (مليار دولار)</h4>
+                            <table class="data-table">
+                                <thead>
+                                    <tr>
+                                        <th>السنة</th>
+                                        <th>الإيرادات</th>
+                                        <th>الأرباح</th>
+                                        <th>الأرباح التراكمية</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr><td>1</td><td>0.89</td><td>0.08</td><td>0.08</td></tr>
+                                    <tr><td>2</td><td>1.18</td><td>0.18</td><td>0.26</td></tr>
+                                    <tr><td>3</td><td>1.56</td><td>0.31</td><td>0.57</td></tr>
+                                    <tr><td>4</td><td>2.06</td><td>0.49</td><td>1.06</td></tr>
+                                    <tr><td>5</td><td>2.72</td><td>0.73</td><td>1.79</td></tr>
+                                    <tr><td>6</td><td>3.59</td><td>1.05</td><td>2.84</td></tr>
+                                    <tr><td>7</td><td>4.74</td><td>1.46</td><td>4.30</td></tr>
+                                    <tr><td>8</td><td>6.26</td><td>1.98</td><td>6.28</td></tr>
+                                    <tr><td>9</td><td>8.26</td><td>2.64</td><td>8.92</td></tr>
+                                    <tr><td>10</td><td>10.91</td><td>3.48</td><td>12.40</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div class="chart-placeholder">
+                            <div class="chart-container">
+                                <canvas id="scenario2-chart" width="400" height="250"></canvas>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 8: السيناريو الثالث -->
+        <section class="slide" id="slide-8">
+            <div class="slide-container">
+                <h2 class="slide-title">السيناريو الثالث: المحلي + العالمي</h2>
+                <div class="scenario-layout">
+                    <div class="scenario-header">
+                        <div class="scenario-info">
+                            <h3>دخول السوق العالمي بقوة</h3>
+                            <p>25% حصة محلية و0.5% من السوق العالمي مع تقنية 14nm-5nm</p>
+                        </div>
+                        <div class="scenario-investment">
+                            <div class="investment-amount">12.5 مليار دولار</div>
+                            <div class="investment-label">الاستثمار الأولي</div>
+                        </div>
+                    </div>
+                    <div class="scenario-metrics">
+                        <div class="metric-card roi">
+                            <div class="metric-title">العائد على الاستثمار</div>
+                            <div class="metric-value">280.0%</div>
+                            <div class="metric-period">عائد متميز</div>
+                        </div>
+                        <div class="metric-card payback">
+                            <div class="metric-title">فترة الاسترداد</div>
+                            <div class="metric-value">2.8 سنة</div>
+                            <div class="metric-period">استرداد سريع جداً</div>
+                        </div>
+                        <div class="metric-card profit">
+                            <div class="metric-title">إجمالي الأرباح</div>
+                            <div class="metric-value">47.50 مليار دولار</div>
+                            <div class="metric-period">أرباح استثنائية</div>
+                        </div>
+                    </div>
+                    <div class="scenario-details">
+                        <div class="financial-table">
+                            <h4>التحليل المالي المفصل (مليار دولار)</h4>
+                            <table class="data-table">
+                                <thead>
+                                    <tr>
+                                        <th>السنة</th>
+                                        <th>الإيرادات</th>
+                                        <th>الأرباح</th>
+                                        <th>الأرباح التراكمية</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr><td>1</td><td>1.85</td><td>0.15</td><td>0.15</td></tr>
+                                    <tr><td>2</td><td>2.63</td><td>0.35</td><td>0.50</td></tr>
+                                    <tr><td>3</td><td>3.74</td><td>0.67</td><td>1.17</td></tr>
+                                    <tr><td>4</td><td>5.31</td><td>1.18</td><td>2.35</td></tr>
+                                    <tr><td>5</td><td>7.55</td><td>1.96</td><td>4.31</td></tr>
+                                    <tr><td>6</td><td>10.73</td><td>3.12</td><td>7.43</td></tr>
+                                    <tr><td>7</td><td>15.26</td><td>4.83</td><td>12.26</td></tr>
+                                    <tr><td>8</td><td>21.71</td><td>7.38</td><td>19.64</td></tr>
+                                    <tr><td>9</td><td>30.85</td><td>11.15</td><td>30.79</td></tr>
+                                    <tr><td>10</td><td>43.86</td><td>16.71</td><td>47.50</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div class="chart-placeholder">
+                            <div class="chart-container">
+                                <canvas id="scenario3-chart" width="400" height="250"></canvas>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 9: السيناريو الرابع -->
+        <section class="slide" id="slide-9">
+            <div class="slide-container">
+                <h2 class="slide-title">السيناريو الرابع: العالمي + الشراكات الاستراتيجية</h2>
+                <div class="scenario-layout">
+                    <div class="scenario-header">
+                        <div class="scenario-info">
+                            <h3>شراكات مع Samsung وIntel</h3>
+                            <p>30% محلي و0.8% عالمي مع مكافأة 20% على الإيرادات</p>
+                        </div>
+                        <div class="scenario-investment">
+                            <div class="investment-amount">18.0 مليار دولار</div>
+                            <div class="investment-label">الاستثمار الأولي</div>
+                        </div>
+                    </div>
+                    <div class="scenario-metrics">
+                        <div class="metric-card roi">
+                            <div class="metric-title">العائد على الاستثمار</div>
+                            <div class="metric-value">582.2%</div>
+                            <div class="metric-period">عائد ممتاز جداً</div>
+                        </div>
+                        <div class="metric-card payback">
+                            <div class="metric-title">فترة الاسترداد</div>
+                            <div class="metric-value">1.9 سنة</div>
+                            <div class="metric-period">استرداد فائق السرعة</div>
+                        </div>
+                        <div class="metric-card profit">
+                            <div class="metric-title">إجمالي الأرباح</div>
+                            <div class="metric-value">122.80 مليار دولار</div>
+                            <div class="metric-period">أرباح خرافية</div>
+                        </div>
+                    </div>
+                    <div class="scenario-details">
+                        <div class="financial-table">
+                            <h4>التحليل المالي المفصل (مليار دولار)</h4>
+                            <table class="data-table">
+                                <thead>
+                                    <tr>
+                                        <th>السنة</th>
+                                        <th>الإيرادات</th>
+                                        <th>الأرباح</th>
+                                        <th>الأرباح التراكمية</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr><td>1</td><td>3.25</td><td>0.38</td><td>0.38</td></tr>
+                                    <tr><td>2</td><td>4.88</td><td>0.79</td><td>1.17</td></tr>
+                                    <tr><td>3</td><td>7.32</td><td>1.46</td><td>2.63</td></tr>
+                                    <tr><td>4</td><td>10.98</td><td>2.52</td><td>5.15</td></tr>
+                                    <tr><td>5</td><td>16.47</td><td>4.21</td><td>9.36</td></tr>
+                                    <tr><td>6</td><td>24.71</td><td>6.93</td><td>16.29</td></tr>
+                                    <tr><td>7</td><td>37.06</td><td>11.34</td><td>27.63</td></tr>
+                                    <tr><td>8</td><td>55.59</td><td>18.35</td><td>45.98</td></tr>
+                                    <tr><td>9</td><td>83.39</td><td>29.51</td><td>75.49</td></tr>
+                                    <tr><td>10</td><td>125.08</td><td>47.31</td><td>122.80</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div class="chart-placeholder">
+                            <div class="chart-container">
+                                <canvas id="scenario4-chart" width="400" height="250"></canvas>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 10: السيناريو الخامس -->
+        <section class="slide" id="slide-10">
+            <div class="slide-container">
+                <h2 class="slide-title">السيناريو الخامس: الحل الشامل + شرائح AI المتقدمة</h2>
+                <div class="scenario-layout premium-scenario">
+                    <div class="scenario-header">
+                        <div class="scenario-info">
+                            <h3>إنتاج شرائح AI وشراكات مع Nvidia وApple</h3>
+                            <p>35% محلي و1.2% عالمي AI مع تقنية 5nm-3nm + AI</p>
+                        </div>
+                        <div class="scenario-investment">
+                            <div class="investment-amount">25.0 مليار دولار</div>
+                            <div class="investment-label">الاستثمار الأولي</div>
+                        </div>
+                    </div>
+                    <div class="scenario-metrics">
+                        <div class="metric-card roi premium">
+                            <div class="metric-title">العائد على الاستثمار</div>
+                            <div class="metric-value">2997.7%</div>
+                            <div class="metric-period">عائد أسطوري</div>
+                        </div>
+                        <div class="metric-card payback premium">
+                            <div class="metric-title">فترة الاسترداد</div>
+                            <div class="metric-value">1.3 سنة</div>
+                            <div class="metric-period">أسرع استرداد</div>
+                        </div>
+                        <div class="metric-card profit premium">
+                            <div class="metric-title">إجمالي الأرباح</div>
+                            <div class="metric-value">774.42 مليار دولار</div>
+                            <div class="metric-period">أرباح تاريخية</div>
+                        </div>
+                    </div>
+                    <div class="scenario-details">
+                        <div class="financial-table premium">
+                            <h4>التحليل المالي المفصل (مليار دولار)</h4>
+                            <table class="data-table">
+                                <thead>
+                                    <tr>
+                                        <th>السنة</th>
+                                        <th>الإيرادات</th>
+                                        <th>الأرباح</th>
+                                        <th>الأرباح التراكمية</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr><td>1</td><td>5.85</td><td>0.92</td><td>0.92</td></tr>
+                                    <tr><td>2</td><td>9.98</td><td>2.19</td><td>3.11</td></tr>
+                                    <tr><td>3</td><td>17.02</td><td>4.76</td><td>7.87</td></tr>
+                                    <tr><td>4</td><td>29.04</td><td>9.68</td><td>17.55</td></tr>
+                                    <tr><td>5</td><td>49.56</td><td>18.84</td><td>36.39</td></tr>
+                                    <tr><td>6</td><td>84.58</td><td>35.12</td><td>71.51</td></tr>
+                                    <tr><td>7</td><td>144.37</td><td>63.53</td><td>135.04</td></tr>
+                                    <tr><td>8</td><td>246.46</td><td>112.41</td><td>247.45</td></tr>
+                                    <tr><td>9</td><td>420.72</td><td>194.33</td><td>441.78</td></tr>
+                                    <tr><td>10</td><td>718.23</td><td>332.64</td><td>774.42</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div class="chart-placeholder">
+                            <div class="chart-container">
+                                <canvas id="scenario5-chart" width="400" height="250"></canvas>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 11: مقارنة السيناريوهات -->
+        <section class="slide" id="slide-11">
+            <div class="slide-container">
+                <h2 class="slide-title">مقارنة السيناريوهات الخمسة</h2>
+                <div class="comparison-overview">
+                    <div class="comparison-table-container">
+                        <table class="comparison-table">
+                            <thead>
+                                <tr>
+                                    <th>السيناريو</th>
+                                    <th>الاستثمار (مليار$)</th>
+                                    <th>العائد %</th>
+                                    <th>الاسترداد (سنة)</th>
+                                    <th>الأرباح (مليار$)</th>
+                                    <th>التقييم</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>المحلي فقط</td>
+                                    <td>3.2</td>
+                                    <td>20.3%</td>
+                                    <td>9.2</td>
+                                    <td>3.85</td>
+                                    <td class="rating basic">أساسي</td>
+                                </tr>
+                                <tr>
+                                    <td>محلي + إقليمي</td>
+                                    <td>5.8</td>
+                                    <td>113.8%</td>
+                                    <td>4.9</td>
+                                    <td>12.40</td>
+                                    <td class="rating good">جيد</td>
+                                </tr>
+                                <tr>
+                                    <td>محلي + عالمي</td>
+                                    <td>12.5</td>
+                                    <td>280.0%</td>
+                                    <td>2.8</td>
+                                    <td>47.50</td>
+                                    <td class="rating excellent">ممتاز</td>
+                                </tr>
+                                <tr>
+                                    <td>عالمي + شراكات</td>
+                                    <td>18.0</td>
+                                    <td>582.2%</td>
+                                    <td>1.9</td>
+                                    <td>122.80</td>
+                                    <td class="rating premium">متقدم</td>
+                                </tr>
+                                <tr class="recommended-row">
+                                    <td>شامل + AI</td>
+                                    <td>25.0</td>
+                                    <td>2997.7%</td>
+                                    <td>1.3</td>
+                                    <td>774.42</td>
+                                    <td class="rating ultimate">استثنائي</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="comparison-chart">
+                        <h3>مقارنة العوائد والأرباح</h3>
+                        <div class="chart-container">
+                            <canvas id="comparison-chart" width="600" height="300"></canvas>
+                        </div>
+                    </div>
+                    <div class="recommendation-box">
+                        <h3>التوصية المثلى</h3>
+                        <div class="recommendation-content">
+                            <div class="rec-icon">🏆</div>
+                            <div class="rec-details">
+                                <h4>السيناريو الخامس: الحل الشامل + شرائح AI المتقدمة</h4>
+                                <p>أعلى عائد في التاريخ مع أقل فترة استرداد وأرباح استثنائية</p>
+                                <div class="rec-highlights">
+                                    <span class="highlight">2997.7% عائد</span>
+                                    <span class="highlight">1.3 سنة استرداد</span>
+                                    <span class="highlight">774 مليار دولار أرباح</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 12: المزايا التنافسية لمصر -->
+        <section class="slide" id="slide-12">
+            <div class="slide-container">
+                <h2 class="slide-title">المزايا التنافسية الفريدة لمصر</h2>
+                <div class="advantages-layout">
+                    <div class="advantages-grid">
+                        <div class="advantage-card strategic">
+                            <div class="advantage-icon">🌍</div>
+                            <h3>الموقع الاستراتيجي</h3>
+                            <div class="advantage-desc">المنطقة الاقتصادية لقناة السويس - بوابة العالم</div>
+                            <div class="advantage-benefit">وصول لأكثر من 2 مليار مستهلك</div>
+                        </div>
+                        <div class="advantage-card fiscal">
+                            <div class="advantage-icon">📊</div>
+                            <h3>الحوافز الضريبية</h3>
+                            <div class="advantage-desc">إعفاءات ضريبية حتى 50% لمدة 7 سنوات</div>
+                            <div class="advantage-benefit">توفير 3.5-12.5 مليار دولار</div>
+                        </div>
+                        <div class="advantage-card material">
+                            <div class="advantage-icon">💎</div>
+                            <h3>رمال السيليكا الفائقة</h3>
+                            <div class="advantage-desc">نقاوة 99.32% - الأفضل عالمياً</div>
+                            <div class="advantage-benefit">توفير 15-20% من تكاليف المواد</div>
+                        </div>
+                        <div class="advantage-card operational">
+                            <div class="advantage-icon">⚡</div>
+                            <h3>تكاليف التشغيل المنخفضة</h3>
+                            <div class="advantage-desc">أقل بـ15-20% من المنافسين العالميين</div>
+                            <div class="advantage-benefit">توفير 2-5 مليار دولار سنوياً</div>
+                        </div>
+                        <div class="advantage-card access">
+                            <div class="advantage-icon">🤝</div>
+                            <h3>اتفاقيات التجارة الحرة</h3>
+                            <div class="advantage-desc">وصول مجاني لأسواق أفريقيا والعرب وأوروبا</div>
+                            <div class="advantage-benefit">زيادة الإيرادات 25-40%</div>
+                        </div>
+                    </div>
+                    <div class="competitive-analysis">
+                        <h3>التحليل التنافسي مقابل المنافسين</h3>
+                        <div class="competitor-comparison">
+                            <div class="competitor-item">
+                                <h4>مقابل تايوان (TSMC)</h4>
+                                <div class="comparison-points">
+                                    <div class="point advantage">✅ تكلفة عمالة أقل 60%</div>
+                                    <div class="point advantage">✅ تكلفة طاقة أقل 30%</div>
+                                    <div class="point advantage">✅ حوافز حكومية أكبر</div>
+                                    <div class="point advantage">✅ موقع أقرب للأسواق الأفريقية والأوروبية</div>
+                                </div>
+                            </div>
+                            <div class="competitor-item">
+                                <h4>مقابل كوريا الجنوبية (Samsung)</h4>
+                                <div class="comparison-points">
+                                    <div class="point advantage">✅ مواد خام محلية متوفرة</div>
+                                    <div class="point advantage">✅ أرض أرخص 80%</div>
+                                    <div class="point advantage">✅ دعم حكومي أقوى</div>
+                                    <div class="point advantage">✅ سوق محلي متنامي</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 13: إدارة المخاطر والتخفيف -->
+        <section class="slide" id="slide-13">
+            <div class="slide-container">
+                <h2 class="slide-title">إدارة المخاطر وخطط التخفيف</h2>
+                <div class="risk-management-layout">
+                    <div class="risks-grid">
+                        <div class="risk-category technical">
+                            <h3>المخاطر التقنية</h3>
+                            <div class="risk-items">
+                                <div class="risk-item high-risk">
+                                    <div class="risk-header">
+                                        <span class="risk-level">عالي</span>
+                                        <h4>نقص المهارات المتخصصة</h4>
+                                    </div>
+                                    <p class="risk-desc">صعوبة إيجاد مهندسين مدربين على تقنيات التصنيع المتقدمة</p>
+                                    <div class="mitigation-plan">
+                                        <strong>خطة التخفيف:</strong>
+                                        <ul>
+                                            <li>برامج تدريب مكثفة مع الجامعات المصرية</li>
+                                            <li>استقدام 500 خبير دولي في السنوات الأولى</li>
+                                            <li>شراكة مع TSMC وSamsung للتدريب</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                <div class="risk-item medium-risk">
+                                    <div class="risk-header">
+                                        <span class="risk-level">متوسط</span>
+                                        <h4>التطور السريع للتكنولوجيا</h4>
+                                    </div>
+                                    <p class="risk-desc">تغير سريع في معايير الصناعة وتقنيات الإنتاج</p>
+                                    <div class="mitigation-plan">
+                                        <strong>خطة التخفيف:</strong>
+                                        <ul>
+                                            <li>استثمار 5% من الإيرادات في البحث والتطوير</li>
+                                            <li>مراكز ابتكار مشتركة مع الشركات العالمية</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="risk-category financial">
+                            <h3>المخاطر المالية</h3>
+                            <div class="risk-items">
+                                <div class="risk-item medium-risk">
+                                    <div class="risk-header">
+                                        <span class="risk-level">متوسط</span>
+                                        <h4>ارتفاع تكاليف الطاقة</h4>
+                                    </div>
+                                    <p class="risk-desc">الطاقة تمثل 5-30% من تكاليف التشغيل</p>
+                                    <div class="mitigation-plan">
+                                        <strong>خطة التخفيف:</strong>
+                                        <ul>
+                                            <li>عقود طاقة متجددة طويلة الأمد</li>
+                                            <li>محطة طاقة شمسية مخصصة 500 ميجاوات</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                <div class="risk-item low-risk">
+                                    <div class="risk-header">
+                                        <span class="risk-level">منخفض</span>
+                                        <h4>تقلبات أسعار الصرف</h4>
+                                    </div>
+                                    <p class="risk-desc">تأثير تقلبات الدولار على التكاليف والإيرادات</p>
+                                    <div class="mitigation-plan">
+                                        <strong>خطة التخفيف:</strong>
+                                        <ul>
+                                            <li>تسعير العقود بالدولار</li>
+                                            <li>استراتيجيات التحوط المالي</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="risk-category market">
+                            <h3>مخاطر السوق</h3>
+                            <div class="risk-items">
+                                <div class="risk-item medium-risk">
+                                    <div class="risk-header">
+                                        <span class="risk-level">متوسط</span>
+                                        <h4>المنافسة الشديدة</h4>
+                                    </div>
+                                    <p class="risk-desc">منافسة قوية من TSMC وSamsung وIntel</p>
+                                    <div class="mitigation-plan">
+                                        <strong>خطة التخفيف:</strong>
+                                        <ul>
+                                            <li>التمايز بالتكلفة والموقع الجغرافي</li>
+                                            <li>شراكات استراتيجية بدلاً من المنافسة المباشرة</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="risk-summary">
+                        <h3>ملخص إدارة المخاطر</h3>
+                        <div class="summary-stats">
+                            <div class="summary-item">
+                                <div class="summary-number">95%</div>
+                                <div class="summary-label">احتمالية النجاح</div>
+                            </div>
+                            <div class="summary-item">
+                                <div class="summary-number">2.5 مليار $</div>
+                                <div class="summary-label">احتياطي الطوارئ</div>
+                            </div>
+                            <div class="summary-item">
+                                <div class="summary-number">24 شهر</div>
+                                <div class="summary-label">فترة الاحتياط</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 14: الجدول الزمني للتنفيذ -->
+        <section class="slide" id="slide-14">
+            <div class="slide-container">
+                <h2 class="slide-title">الجدول الزمني المفصل للتنفيذ</h2>
+                <div class="timeline-layout">
+                    <div class="timeline-container">
+                        <div class="timeline-phase phase-1">
+                            <div class="phase-marker">
+                                <div class="phase-number">1</div>
+                                <div class="phase-duration">12 شهر</div>
+                            </div>
+                            <div class="phase-content">
+                                <h3>التصميم والتخطيط</h3>
+                                <div class="phase-cost">0.5 مليار دولار</div>
+                                <div class="phase-details">
+                                    <ul>
+                                        <li>دراسة الجدوى المفصلة</li>
+                                        <li>التصميم المعماري والهندسي</li>
+                                        <li>الحصول على التصاريح والموافقات</li>
+                                        <li>توقيع عقود المعدات الأساسية</li>
+                                        <li>تجهيز فريق الإدارة والتشغيل</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="timeline-phase phase-2">
+                            <div class="phase-marker">
+                                <div class="phase-number">2</div>
+                                <div class="phase-duration">24 شهر</div>
+                            </div>
+                            <div class="phase-content">
+                                <h3>البناء والبنية التحتية</h3>
+                                <div class="phase-cost">8.0 مليار دولار</div>
+                                <div class="phase-details">
+                                    <ul>
+                                        <li>بناء المصنع الرئيسي (Clean Room Class 1)</li>
+                                        <li>تجهيز شبكات الكهرباء والمياه</li>
+                                        <li>محطة طاقة شمسية مخصصة</li>
+                                        <li>أنظمة التكييف والتنقية المتقدمة</li>
+                                        <li>مرافق الموظفين والإدارة</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="timeline-phase phase-3">
+                            <div class="phase-marker">
+                                <div class="phase-number">3</div>
+                                <div class="phase-duration">18 شهر</div>
+                            </div>
+                            <div class="phase-content">
+                                <h3>تركيب المعدات والآلات</h3>
+                                <div class="phase-cost">15.0 مليار دولار</div>
+                                <div class="phase-details">
+                                    <ul>
+                                        <li>تركيب معدات ASML EUV</li>
+                                        <li>خطوط الإنتاج الكاملة</li>
+                                        <li>أنظمة الفحص والجودة</li>
+                                        <li>معدات التعبئة والتغليف</li>
+                                        <li>أنظمة الأتمتة والتحكم</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="timeline-phase phase-4">
+                            <div class="phase-marker">
+                                <div class="phase-number">4</div>
+                                <div class="phase-duration">6 شهور</div>
+                            </div>
+                            <div class="phase-content">
+                                <h3>التشغيل التجريبي</h3>
+                                <div class="phase-cost">0.5 مليار دولار</div>
+                                <div class="phase-details">
+                                    <ul>
+                                        <li>اختبار جميع خطوط الإنتاج</li>
+                                        <li>تدريب الفرق التشغيلية</li>
+                                        <li>إنتاج عينات تجريبية</li>
+                                        <li>ضمان معايير الجودة العالمية</li>
+                                        <li>الحصول على الشهادات الدولية</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="timeline-phase phase-5">
+                            <div class="phase-marker">
+                                <div class="phase-number">5</div>
+                                <div class="phase-duration">مستمر</div>
+                            </div>
+                            <div class="phase-content">
+                                <h3>الإنتاج الكامل والتوسع</h3>
+                                <div class="phase-cost">1.0 مليار دولار سنوياً</div>
+                                <div class="phase-details">
+                                    <ul>
+                                        <li>بدء الإنتاج بالطاقة الكاملة</li>
+                                        <li>تنفيذ عقود العملاء الأساسيين</li>
+                                        <li>التوسع في الأسواق العالمية</li>
+                                        <li>تطوير منتجات جديدة</li>
+                                        <li>الاستثمار المستمر في R&D</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-summary">
+                        <h3>ملخص الجدول الزمني</h3>
+                        <div class="summary-cards">
+                            <div class="summary-card">
+                                <div class="card-title">إجمالي فترة التطوير</div>
+                                <div class="card-value">5 سنوات</div>
+                                <div class="card-desc">من التخطيط حتى الإنتاج الكامل</div>
+                            </div>
+                            <div class="summary-card">
+                                <div class="card-title">بدء العائدات</div>
+                                <div class="card-value">السنة 4</div>
+                                <div class="card-desc">بداية التدفق النقدي الإيجابي</div>
+                            </div>
+                            <div class="summary-card">
+                                <div class="card-title">الطاقة الكاملة</div>
+                                <div class="card-value">السنة 5</div>
+                                <div class="card-desc">100% من الطاقة الإنتاجية</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 15: التوصيات والدعوة للاستثمار -->
+        <section class="slide" id="slide-15">
+            <div class="slide-container">
+                <h2 class="slide-title">التوصيات النهائية والدعوة للاستثمار</h2>
+                <div class="final-layout">
+                    <div class="key-highlights">
+                        <div class="highlight-box strategic">
+                            <div class="highlight-icon">🚀</div>
+                            <h3>فرصة استراتيجية تاريخية</h3>
+                            <p>دخول سوق بقيمة 700+ مليار دولار مع نمو 11.2% سنوياً</p>
+                        </div>
+                        <div class="highlight-box advantage">
+                            <div class="highlight-icon">💎</div>
+                            <h3>مزايا تنافسية فريدة لا تتكرر</h3>
+                            <p>موقع قناة السويس + مواد خام محلية + دعم حكومي استثنائي</p>
+                        </div>
+                        <div class="highlight-box returns">
+                            <div class="highlight-icon">📈</div>
+                            <h3>عوائد أسطورية مؤكدة</h3>
+                            <p>حتى 2997.7% عائد مع فترة استرداد 1.3 سنة فقط</p>
+                        </div>
+                    </div>
+                    
+                    <div class="final-recommendation">
+                        <h3>التوصية الأولى والأخيرة</h3>
+                        <div class="recommendation-banner">
+                            <div class="banner-content">
+                                <div class="banner-title">السيناريو الخامس: الحل الشامل + شرائح AI المتقدمة</div>
+                                <div class="banner-investment">25 مليار دولار استثمار</div>
+                            </div>
+                            <div class="banner-metrics">
+                                <div class="banner-metric">
+                                    <span class="metric-label">العائد</span>
+                                    <span class="metric-number">2997.7%</span>
+                                </div>
+                                <div class="banner-metric">
+                                    <span class="metric-label">الأرباح</span>
+                                    <span class="metric-number">774.42 مليار $</span>
+                                </div>
+                                <div class="banner-metric">
+                                    <span class="metric-label">الاسترداد</span>
+                                    <span class="metric-number">1.3 سنة</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="recommendation-reasons">
+                            <h4>لماذا هذا السيناريو؟</h4>
+                            <ul>
+                                <li>✅ يستفيد من النمو الهائل في قطاع الذكاء الاصطناعي (+29.3% سنوياً)</li>
+                                <li>✅ شراكات مع عمالقة التكنولوجيا (Nvidia, Apple, Google)</li>
+                                <li>✅ تقنيات 5nm-3nm الأحدث عالمياً</li>
+                                <li>✅ هوامش ربح استثنائية في شرائح AI</li>
+                                <li>✅ يضع مصر كمركز عالمي لتكنولوجيا المستقبل</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="action-plan">
+                        <h3>خطة العمل الفورية</h3>
+                        <div class="action-steps">
+                            <div class="action-step">
+                                <div class="step-number">1</div>
+                                <div class="step-content">
+                                    <h4>الأسبوع القادم</h4>
+                                    <p>اجتماع تفصيلي مع الفريق التقني والمالي</p>
+                                </div>
+                            </div>
+                            <div class="action-step">
+                                <div class="step-number">2</div>
+                                <div class="step-content">
+                                    <h4>خلال شهر</h4>
+                                    <p>إنهاء دراسة الجدوى المفصلة والاتفاقيات الأولية</p>
+                                </div>
+                            </div>
+                            <div class="action-step">
+                                <div class="step-number">3</div>
+                                <div class="step-content">
+                                    <h4>خلال 3 أشهر</h4>
+                                    <p>توقيع العقود وبدء المرحلة الأولى من التنفيذ</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="final-call">
+                        <h3>هل أنت مستعد لتغيير مستقبل التكنولوجيا في الشرق الأوسط؟</h3>
+                        <div class="cta-section">
+                            <div class="cta-buttons">
+                                <button class="btn btn--primary btn--large" id="confirm-investment">
+                                    أؤكد الاستثمار الآن
+                                </button>
+                                <button class="btn btn--secondary btn--large" id="schedule-meeting">
+                                    أريد اجتماع مفصل
+                                </button>
+                            </div>
+                            <div class="contact-details">
+                                <div class="contact-item">
+                                    <strong>للتواصل المباشر:</strong> invest@setmanufacturing.eg
+                                </div>
+                                <div class="contact-item">
+                                    <strong>الهاتف:</strong> +20 100 123 4567
+                                </div>
+                                <div class="contact-item">
+                                    <strong>العنوان:</strong> المنطقة الاقتصادية لقناة السويس، مصر
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Loading Screen -->
+    <div class="loading-overlay" id="loading-screen">
+        <div class="loading-content">
+            <div class="loading-icon">💎</div>
+            <div class="loading-text">جاري تحميل العرض التقديمي...</div>
+            <div class="loading-bar">
+                <div class="loading-progress" id="loading-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
